@@ -1,0 +1,857 @@
+2025-08-03 01:44:51,708 1 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:44:51,709 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:44:51,709 1 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:44:51,709 1 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:44:51,811 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:44:51,815 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:44:51,918 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on 0.0.0.0:8069 
+2025-08-03 01:44:51,920 33 INFO ? odoo.service.server: Worker WorkerHTTP (33) alive 
+2025-08-03 01:44:51,921 34 INFO ? odoo.service.server: Worker WorkerHTTP (34) alive 
+2025-08-03 01:44:51,924 37 INFO ? odoo.service.server: Worker WorkerCron (37) alive 
+2025-08-03 01:44:51,925 38 INFO ? odoo.service.server: Worker WorkerCron (38) alive 
+2025-08-03 01:44:52,368 35 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:44:52,368 35 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:44:52,369 35 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:44:52,369 35 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:44:52,476 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:44:52,483 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:44:52,591 35 INFO ? odoo.service.server: Evented Service (longpolling) running on 0.0.0.0:8072 
+2025-08-03 01:45:00,168 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:45:00] "GET /web/health HTTP/1.1" 200 - 1 0.002 0.023
+2025-08-03 01:45:18,990 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:45:18] "HEAD / HTTP/1.1" 303 - 1 0.001 0.006
+2025-08-03 01:46:43,581 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET / HTTP/1.1" 303 - 1 0.001 0.011
+2025-08-03 01:46:43,619 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /odoo HTTP/1.1" 303 - 2 0.002 0.031
+2025-08-03 01:46:43,830 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/database/selector HTTP/1.1" 200 - 2 0.003 0.165
+2025-08-03 01:46:43,893 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/src/libs/fontawesome/css/font-awesome.css HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,902 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/index.js HTTP/1.1" 200 - 1 0.001 0.007
+2025-08-03 01:46:43,910 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/dom/data.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,917 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/dom/event-handler.js HTTP/1.1" 200 - 1 0.001 0.005
+2025-08-03 01:46:43,925 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/dom/manipulator.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,932 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/dom/selector-engine.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,940 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/config.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,947 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/component-functions.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,956 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/backdrop.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,963 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/focustrap.js HTTP/1.1" 200 - 1 0.001 0.005
+2025-08-03 01:46:43,972 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/util/scrollbar.js HTTP/1.1" 200 - 1 0.002 0.007
+2025-08-03 01:46:43,980 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/base-component.js HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:43,989 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/lib/bootstrap/js/dist/modal.js HTTP/1.1" 200 - 1 0.001 0.007
+2025-08-03 01:46:43,999 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:43] "GET /web/static/src/public/database_manager.js HTTP/1.1" 200 - 1 0.001 0.008
+2025-08-03 01:46:44,003 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:44] "GET /web/static/lib/bootstrap/dist/css/bootstrap.css HTTP/1.1" 200 - 1 0.001 0.117
+2025-08-03 01:46:44,012 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:44] "GET /web/static/img/logo2.png HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:44,135 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:44] "GET /web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0 HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:44,154 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:44] "GET /web/static/img/favicon.ico HTTP/1.1" 200 - 1 0.001 0.006
+2025-08-03 01:46:44,872 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:44] "GET /web/service-worker.js HTTP/1.1" 404 - 1 0.003 0.027
+2025-08-03 01:46:57,195 34 ERROR None odoo.addons.web.controllers.database: Database creation error. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/web/controllers/database.py", line 81, in create
+    dispatch_rpc('db', 'create_database', [master_pwd, name, bool(post.get('demo')), lang, password, post['login'], country_code, post['phone']])
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 412, in dispatch_rpc
+    return dispatch(method, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/db.py", line 494, in dispatch
+    check_super(passwd)
+  File "/usr/lib/python3/dist-packages/odoo/service/db.py", line 60, in check_super
+    raise odoo.exceptions.AccessDenied()
+odoo.exceptions.AccessDenied: Access Denied
+2025-08-03 01:46:57,234 34 INFO None werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:57] "POST /web/database/create HTTP/1.1" 200 - 2 0.002 0.045
+2025-08-03 01:46:58,306 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:58] "GET /web/service-worker.js HTTP/1.1" 404 - 1 0.002 0.021
+2025-08-03 01:46:59,264 33 ERROR ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:46:59] Request timed out: TimeoutError('timed out') - - -
+2025-08-03 01:47:26,406 33 INFO None odoo.service.db: Create database `prueba`. 
+2025-08-03 01:47:26,787 33 INFO None odoo.modules.loading: loading 1 modules... 
+2025-08-03 01:47:26,787 33 INFO None odoo.modules.loading: Loading module base (1/1) 
+2025-08-03 01:47:26,804 33 INFO None odoo.modules.registry: module base: creating or updating database tables 
+2025-08-03 01:47:27,139 33 INFO None odoo.models: Prepare computation of ir.module.module.menus_by_module 
+2025-08-03 01:47:27,139 33 INFO None odoo.models: Prepare computation of ir.module.module.reports_by_module 
+2025-08-03 01:47:27,139 33 INFO None odoo.models: Prepare computation of ir.module.module.views_by_module 
+2025-08-03 01:47:27,267 33 INFO None odoo.models: Prepare computation of res.partner.user_id 
+2025-08-03 01:47:27,267 33 INFO None odoo.models: Prepare computation of res.partner.commercial_partner_id 
+2025-08-03 01:47:27,267 33 INFO None odoo.models: Prepare computation of res.partner.complete_name 
+2025-08-03 01:47:27,267 33 INFO None odoo.models: Prepare computation of res.partner.company_registry 
+2025-08-03 01:47:27,268 33 INFO None odoo.models: Prepare computation of res.partner.commercial_company_name 
+2025-08-03 01:47:27,268 33 INFO None odoo.models: Prepare computation of res.partner.partner_share 
+2025-08-03 01:47:27,298 33 INFO None odoo.models: Prepare computation of res.currency.decimal_places 
+2025-08-03 01:47:27,319 33 INFO None odoo.models: Prepare computation of res.company.uses_default_logo 
+2025-08-03 01:47:27,319 33 INFO None odoo.models: Prepare computation of res.company.logo_web 
+2025-08-03 01:47:27,322 33 INFO None odoo.models: Computing parent_path for table res_company... 
+2025-08-03 01:47:27,343 33 INFO None odoo.models: Prepare computation of res.users.signature 
+2025-08-03 01:47:27,343 33 INFO None odoo.models: Prepare computation of res.users.share 
+2025-08-03 01:47:28,353 33 INFO None odoo.modules.loading: loading base/data/res_bank.xml 
+2025-08-03 01:47:28,357 33 INFO None odoo.modules.loading: loading base/data/res.lang.csv 
+2025-08-03 01:47:28,376 33 INFO None odoo.modules.loading: loading base/data/res_lang_data.xml 
+2025-08-03 01:47:28,397 33 INFO None odoo.modules.loading: loading base/data/res_partner_data.xml 
+2025-08-03 01:47:28,424 33 INFO None odoo.modules.loading: loading base/data/res_currency_data.xml 
+2025-08-03 01:47:28,613 33 INFO None odoo.modules.loading: loading base/data/res_company_data.xml 
+2025-08-03 01:47:28,617 33 INFO None odoo.modules.loading: loading base/data/res_users_data.xml 
+2025-08-03 01:47:29,201 33 INFO None odoo.modules.loading: loading base/data/report_paperformat_data.xml 
+2025-08-03 01:47:29,206 33 INFO None odoo.modules.loading: loading base/data/res_country_data.xml 
+2025-08-03 01:47:29,370 33 INFO None odoo.modules.loading: loading base/data/ir_demo_data.xml 
+2025-08-03 01:47:29,377 33 INFO None odoo.modules.loading: loading base/security/base_groups.xml 
+2025-08-03 01:47:29,525 33 INFO None odoo.modules.loading: loading base/security/base_security.xml 
+2025-08-03 01:47:29,585 33 INFO None odoo.modules.loading: loading base/views/base_menus.xml 
+2025-08-03 01:47:29,612 33 INFO None odoo.modules.loading: loading base/views/decimal_precision_views.xml 
+2025-08-03 01:47:29,620 33 INFO None odoo.modules.loading: loading base/views/res_config_views.xml 
+2025-08-03 01:47:29,623 33 INFO None odoo.modules.loading: loading base/data/res.country.state.csv 
+2025-08-03 01:47:29,945 33 INFO None odoo.modules.loading: loading base/views/ir_actions_views.xml 
+2025-08-03 01:47:30,017 33 INFO None odoo.modules.loading: loading base/views/ir_asset_views.xml 
+2025-08-03 01:47:30,025 33 INFO None odoo.modules.loading: loading base/views/ir_config_parameter_views.xml 
+2025-08-03 01:47:30,033 33 INFO None odoo.modules.loading: loading base/views/ir_cron_views.xml 
+2025-08-03 01:47:30,046 33 INFO None odoo.modules.loading: loading base/views/ir_cron_trigger_views.xml 
+2025-08-03 01:47:30,053 33 INFO None odoo.modules.loading: loading base/views/ir_filters_views.xml 
+2025-08-03 01:47:30,062 33 INFO None odoo.modules.loading: loading base/views/ir_mail_server_views.xml 
+2025-08-03 01:47:30,073 33 INFO None odoo.modules.loading: loading base/views/ir_model_views.xml 
+2025-08-03 01:47:30,139 33 INFO None odoo.modules.loading: loading base/views/ir_attachment_views.xml 
+2025-08-03 01:47:30,149 33 INFO None odoo.modules.loading: loading base/views/ir_rule_views.xml 
+2025-08-03 01:47:30,159 33 INFO None odoo.modules.loading: loading base/views/ir_sequence_views.xml 
+2025-08-03 01:47:30,168 33 INFO None odoo.modules.loading: loading base/views/ir_ui_menu_views.xml 
+2025-08-03 01:47:30,177 33 INFO None odoo.modules.loading: loading base/views/ir_ui_view_views.xml 
+2025-08-03 01:47:30,198 33 INFO None odoo.modules.loading: loading base/views/ir_default_views.xml 
+2025-08-03 01:47:30,206 33 INFO None odoo.modules.loading: loading base/data/ir_config_parameter_data.xml 
+2025-08-03 01:47:30,208 33 INFO None odoo.modules.loading: loading base/data/ir_cron_data.xml 
+2025-08-03 01:47:30,213 33 INFO None odoo.modules.loading: loading base/report/ir_model_report.xml 
+2025-08-03 01:47:30,215 33 INFO None odoo.modules.loading: loading base/report/ir_model_templates.xml 
+2025-08-03 01:47:30,219 33 INFO None odoo.modules.loading: loading base/views/ir_logging_views.xml 
+2025-08-03 01:47:30,228 33 INFO None odoo.modules.loading: loading base/views/ir_qweb_widget_templates.xml 
+2025-08-03 01:47:30,235 33 INFO None odoo.modules.loading: loading base/views/ir_module_views.xml 
+2025-08-03 01:47:30,263 33 INFO None odoo.modules.loading: loading base/data/ir_module_category_data.xml 
+2025-08-03 01:47:30,290 33 INFO None odoo.modules.loading: loading base/data/ir_module_module.xml 
+2025-08-03 01:47:30,314 33 INFO None odoo.modules.loading: loading base/report/ir_module_reports.xml 
+2025-08-03 01:47:30,316 33 INFO None odoo.modules.loading: loading base/report/ir_module_report_templates.xml 
+2025-08-03 01:47:30,319 33 INFO None odoo.modules.loading: loading base/wizard/base_module_update_views.xml 
+2025-08-03 01:47:30,326 33 INFO None odoo.modules.loading: loading base/wizard/base_language_install_views.xml 
+2025-08-03 01:47:30,332 33 INFO None odoo.modules.loading: loading base/wizard/base_import_language_views.xml 
+2025-08-03 01:47:30,337 33 INFO None odoo.modules.loading: loading base/wizard/base_module_upgrade_views.xml 
+2025-08-03 01:47:30,346 33 INFO None odoo.modules.loading: loading base/wizard/base_module_uninstall_views.xml 
+2025-08-03 01:47:30,351 33 INFO None odoo.modules.loading: loading base/wizard/base_export_language_views.xml 
+2025-08-03 01:47:30,357 33 INFO None odoo.modules.loading: loading base/wizard/base_partner_merge_views.xml 
+2025-08-03 01:47:30,364 33 INFO None odoo.modules.loading: loading base/data/ir_demo_failure_data.xml 
+2025-08-03 01:47:30,372 33 INFO None odoo.modules.loading: loading base/views/ir_profile_views.xml 
+2025-08-03 01:47:30,382 33 INFO None odoo.modules.loading: loading base/views/res_company_views.xml 
+2025-08-03 01:47:30,393 33 INFO None odoo.modules.loading: loading base/views/res_lang_views.xml 
+2025-08-03 01:47:30,403 33 INFO None odoo.modules.loading: loading base/views/res_partner_views.xml 
+2025-08-03 01:47:30,449 33 INFO None odoo.modules.loading: loading base/views/res_bank_views.xml 
+2025-08-03 01:47:30,463 33 INFO None odoo.modules.loading: loading base/views/res_country_views.xml 
+2025-08-03 01:47:30,483 33 INFO None odoo.modules.loading: loading base/views/res_currency_views.xml 
+2025-08-03 01:47:30,504 33 INFO None odoo.modules.loading: loading base/views/res_users_views.xml 
+2025-08-03 01:47:30,558 33 INFO None odoo.modules.loading: loading base/views/res_device_views.xml 
+2025-08-03 01:47:30,568 33 INFO None odoo.modules.loading: loading base/views/res_users_identitycheck_views.xml 
+2025-08-03 01:47:30,571 33 INFO None odoo.modules.loading: loading base/views/res_config_settings_views.xml 
+2025-08-03 01:47:30,575 33 INFO None odoo.modules.loading: loading base/views/report_paperformat_views.xml 
+2025-08-03 01:47:30,585 33 INFO None odoo.modules.loading: loading base/security/ir.model.access.csv 
+2025-08-03 01:47:30,637 33 INFO None odoo.modules.loading: Module base: loading demo 
+2025-08-03 01:47:30,638 33 INFO None odoo.modules.loading: loading base/data/res_users_demo.xml 
+2025-08-03 01:47:31,539 33 INFO None odoo.modules.loading: loading base/data/res_partner_bank_demo.xml 
+2025-08-03 01:47:31,542 33 INFO None odoo.modules.loading: loading base/data/res_currency_demo.xml 
+2025-08-03 01:47:31,545 33 INFO None odoo.modules.loading: loading base/data/res_currency_rate_demo.xml 
+2025-08-03 01:47:31,636 33 INFO None odoo.modules.loading: loading base/data/res_bank_demo.xml 
+2025-08-03 01:47:31,639 33 INFO None odoo.modules.loading: loading base/data/res_partner_demo.xml 
+2025-08-03 01:47:31,717 33 INFO None odoo.modules.loading: loading base/data/res_partner_image_demo.xml 
+2025-08-03 01:47:31,962 33 INFO None odoo.modules.loading: Module base loaded in 5.17s, 9250 queries (+9250 other) 
+2025-08-03 01:47:31,962 33 INFO None odoo.modules.loading: 1 modules loaded in 5.17s, 9250 queries (+9250 extra) 
+2025-08-03 01:47:31,976 33 INFO None odoo.modules.loading: updating modules list 
+2025-08-03 01:47:31,976 33 INFO None odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2025-08-03 01:47:32,232 33 INFO None odoo.modules.loading: loading 12 modules... 
+2025-08-03 01:47:32,232 33 INFO None odoo.modules.loading: Loading module web (2/12) 
+2025-08-03 01:47:32,245 33 INFO None odoo.modules.registry: module web: creating or updating database tables 
+2025-08-03 01:47:32,527 33 INFO None odoo.modules.loading: loading web/security/ir.model.access.csv 
+2025-08-03 01:47:32,532 33 INFO None odoo.modules.loading: loading web/views/webclient_templates.xml 
+2025-08-03 01:47:32,555 33 INFO None odoo.modules.loading: loading web/views/report_templates.xml 
+2025-08-03 01:47:32,594 33 INFO None odoo.modules.loading: loading web/views/base_document_layout_views.xml 
+2025-08-03 01:47:32,601 33 INFO None odoo.modules.loading: loading web/views/partner_view.xml 
+2025-08-03 01:47:32,604 33 INFO None odoo.modules.loading: loading web/views/speedscope_template.xml 
+2025-08-03 01:47:32,607 33 INFO None odoo.modules.loading: loading web/views/neutralize_views.xml 
+2025-08-03 01:47:32,610 33 INFO None odoo.modules.loading: loading web/data/ir_attachment.xml 
+2025-08-03 01:47:32,612 33 INFO None odoo.modules.loading: loading web/data/report_layout.xml 
+2025-08-03 01:47:32,633 33 INFO None odoo.modules.loading: Module web loaded in 0.40s, 1101 queries (+1101 other) 
+2025-08-03 01:47:32,633 33 INFO None odoo.modules.loading: Loading module auth_totp (3/12) 
+2025-08-03 01:47:32,649 33 INFO None odoo.modules.registry: module auth_totp: creating or updating database tables 
+2025-08-03 01:47:32,686 33 INFO None odoo.modules.loading: loading auth_totp/security/security.xml 
+2025-08-03 01:47:32,698 33 INFO None odoo.modules.loading: loading auth_totp/security/ir.model.access.csv 
+2025-08-03 01:47:32,702 33 INFO None odoo.modules.loading: loading auth_totp/data/ir_action_data.xml 
+2025-08-03 01:47:32,705 33 INFO None odoo.modules.loading: loading auth_totp/views/res_users_views.xml 
+2025-08-03 01:47:32,719 33 INFO None odoo.modules.loading: loading auth_totp/views/templates.xml 
+2025-08-03 01:47:32,722 33 INFO None odoo.modules.loading: loading auth_totp/wizard/auth_totp_wizard_views.xml 
+2025-08-03 01:47:32,733 33 INFO None odoo.modules.loading: Module auth_totp loaded in 0.10s, 188 queries (+188 other) 
+2025-08-03 01:47:32,733 33 INFO None odoo.modules.loading: Loading module base_import (4/12) 
+2025-08-03 01:47:32,834 33 INFO None odoo.modules.registry: module base_import: creating or updating database tables 
+2025-08-03 01:47:33,145 33 INFO None odoo.modules.loading: loading base_import/security/ir.model.access.csv 
+2025-08-03 01:47:33,155 33 INFO None odoo.modules.loading: Module base_import loaded in 0.42s, 878 queries (+878 other) 
+2025-08-03 01:47:33,155 33 INFO None odoo.modules.loading: Loading module base_import_module (5/12) 
+2025-08-03 01:47:33,166 33 INFO None odoo.modules.registry: module base_import_module: creating or updating database tables 
+2025-08-03 01:47:33,205 33 INFO None odoo.modules.loading: loading base_import_module/security/ir.model.access.csv 
+2025-08-03 01:47:33,209 33 INFO None odoo.modules.loading: loading base_import_module/views/base_import_module_view.xml 
+2025-08-03 01:47:33,218 33 INFO None odoo.modules.loading: loading base_import_module/views/ir_module_views.xml 
+2025-08-03 01:47:33,240 33 INFO None odoo.modules.loading: Module base_import_module loaded in 0.08s, 164 queries (+164 other) 
+2025-08-03 01:47:33,240 33 INFO None odoo.modules.loading: Loading module base_setup (6/12) 
+2025-08-03 01:47:33,251 33 INFO None odoo.modules.registry: module base_setup: creating or updating database tables 
+2025-08-03 01:47:33,277 33 INFO None odoo.modules.loading: loading base_setup/data/base_setup_data.xml 
+2025-08-03 01:47:33,281 33 INFO None odoo.modules.loading: loading base_setup/views/res_config_settings_views.xml 
+2025-08-03 01:47:33,296 33 INFO None odoo.modules.loading: loading base_setup/views/res_partner_views.xml 
+2025-08-03 01:47:33,305 33 INFO None odoo.modules.loading: Module base_setup loaded in 0.07s, 150 queries (+150 other) 
+2025-08-03 01:47:33,306 33 INFO None odoo.modules.loading: Loading module bus (7/12) 
+2025-08-03 01:47:33,321 33 INFO None odoo.modules.registry: module bus: creating or updating database tables 
+2025-08-03 01:47:33,387 33 INFO None odoo.modules.loading: loading bus/security/ir.model.access.csv 
+2025-08-03 01:47:33,397 33 INFO None odoo.modules.loading: Module bus loaded in 0.09s, 165 queries (+165 other) 
+2025-08-03 01:47:33,397 33 INFO None odoo.modules.loading: Loading module web_tour (8/12) 
+2025-08-03 01:47:33,407 33 INFO None odoo.modules.registry: module web_tour: creating or updating database tables 
+2025-08-03 01:47:33,411 33 INFO None odoo.models: Prepare computation of res.users.tour_enabled 
+2025-08-03 01:47:33,467 33 INFO None odoo.modules.loading: loading web_tour/security/ir.model.access.csv 
+2025-08-03 01:47:33,476 33 INFO None odoo.modules.loading: loading web_tour/views/tour_views.xml 
+2025-08-03 01:47:33,493 33 INFO None odoo.modules.loading: loading web_tour/views/res_users_views.xml 
+2025-08-03 01:47:33,507 33 INFO None odoo.modules.loading: Module web_tour loaded in 0.11s, 188 queries (+188 other) 
+2025-08-03 01:47:33,508 33 INFO None odoo.modules.loading: Loading module html_editor (9/12) 
+2025-08-03 01:47:33,553 33 INFO None odoo.modules.registry: module html_editor: creating or updating database tables 
+2025-08-03 01:47:33,580 33 INFO None odoo.modules.loading: Module html_editor loaded in 0.07s, 46 queries (+46 other) 
+2025-08-03 01:47:33,580 33 INFO None odoo.modules.loading: Loading module iap (10/12) 
+2025-08-03 01:47:33,590 33 INFO None odoo.modules.registry: module iap: creating or updating database tables 
+2025-08-03 01:47:33,644 33 INFO None odoo.modules.loading: loading iap/data/services.xml 
+2025-08-03 01:47:33,647 33 INFO None odoo.modules.loading: loading iap/security/ir.model.access.csv 
+2025-08-03 01:47:33,654 33 INFO None odoo.modules.loading: loading iap/security/ir_rule.xml 
+2025-08-03 01:47:33,659 33 INFO None odoo.modules.loading: loading iap/views/iap_views.xml 
+2025-08-03 01:47:33,674 33 INFO None odoo.modules.loading: loading iap/views/res_config_settings.xml 
+2025-08-03 01:47:33,687 33 INFO None odoo.modules.loading: Module iap loaded in 0.11s, 183 queries (+183 other) 
+2025-08-03 01:47:33,688 33 INFO None odoo.modules.loading: Loading module web_editor (11/12) 
+2025-08-03 01:47:33,709 33 INFO None odoo.modules.registry: module web_editor: creating or updating database tables 
+2025-08-03 01:47:34,075 33 INFO None odoo.modules.loading: loading web_editor/security/ir.model.access.csv 
+2025-08-03 01:47:34,080 33 INFO None odoo.modules.loading: loading web_editor/data/editor_assets.xml 
+2025-08-03 01:47:34,082 33 INFO None odoo.modules.loading: loading web_editor/views/editor.xml 
+2025-08-03 01:47:34,089 33 INFO None odoo.modules.loading: loading web_editor/views/snippets.xml 
+2025-08-03 01:47:34,113 33 INFO None odoo.modules.loading: Module web_editor loaded in 0.43s, 1008 queries (+1008 other) 
+2025-08-03 01:47:34,114 33 INFO None odoo.modules.loading: Loading module web_unsplash (12/12) 
+2025-08-03 01:47:34,125 33 INFO None odoo.modules.registry: module web_unsplash: creating or updating database tables 
+2025-08-03 01:47:34,152 33 INFO None odoo.modules.loading: loading web_unsplash/views/res_config_settings_view.xml 
+2025-08-03 01:47:34,166 33 INFO None odoo.modules.loading: Module web_unsplash loaded in 0.05s, 98 queries (+98 other) 
+2025-08-03 01:47:34,166 33 INFO None odoo.modules.loading: 12 modules loaded in 1.93s, 4169 queries (+4169 extra) 
+2025-08-03 01:47:34,274 33 INFO None odoo.modules.loading: Modules loaded. 
+2025-08-03 01:47:34,277 33 INFO None odoo.modules.registry: Registry changed, signaling through the database 
+2025-08-03 01:47:34,278 33 INFO None odoo.modules.registry: Registry loaded in 7.496s 
+2025-08-03 01:47:34,855 33 INFO None odoo.addons.base.models.res_users: Login successful for db:prueba login:admin from 172.20.0.1 
+2025-08-03 01:47:34,860 33 INFO None werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:34] "POST /web/database/create HTTP/1.1" 303 - 19908 3.755 4.991
+2025-08-03 01:47:34,873 34 INFO ? odoo.modules.loading: loading 1 modules... 
+2025-08-03 01:47:34,879 34 INFO ? odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2025-08-03 01:47:34,880 34 INFO ? odoo.modules.loading: loading 12 modules... 
+2025-08-03 01:47:35,016 34 INFO ? odoo.modules.loading: 12 modules loaded in 0.14s, 0 queries (+0 extra) 
+2025-08-03 01:47:35,037 34 INFO ? odoo.modules.loading: Modules loaded. 
+2025-08-03 01:47:35,038 34 INFO ? odoo.modules.registry: Registry loaded in 0.174s 
+2025-08-03 01:47:35,039 34 INFO prueba odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-08-03 01:47:35,049 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /odoo HTTP/1.1" 303 - 20 0.008 0.178
+2025-08-03 01:47:35,120 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/login?redirect=/odoo? HTTP/1.1" 200 - 57 0.011 0.056
+2025-08-03 01:47:35,140 33 INFO prueba odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-08-03 01:47:35,188 33 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/944fe34/web.assets_frontend_minimal.min.js (id:194) 
+2025-08-03 01:47:35,190 33 INFO prueba odoo.modules.registry: Caches invalidated, signaling through the database: ['default'] 
+2025-08-03 01:47:35,196 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/assets/944fe34/web.assets_frontend_minimal.min.js HTTP/1.1" 200 - 16 0.003 0.053
+2025-08-03 01:47:35,580 34 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d8d2511/web.assets_frontend.min.css (id:195) 
+2025-08-03 01:47:35,583 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/assets/d8d2511/web.assets_frontend.min.css HTTP/1.1" 200 - 12 0.011 0.433
+2025-08-03 01:47:35,588 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/binary/company_logo HTTP/1.1" 200 - 2 0.001 0.002
+2025-08-03 01:47:35,617 34 INFO ? odoo.modules.registry: Invalidating caches after database signaling: ['default', 'templates.cached_values'] 
+2025-08-03 01:47:35,833 34 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/b49312a/web.assets_frontend_lazy.min.js (id:196) 
+2025-08-03 01:47:35,835 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/assets/b49312a/web.assets_frontend_lazy.min.js HTTP/1.1" 200 - 16 0.003 0.216
+2025-08-03 01:47:35,902 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/service-worker.js HTTP/1.1" 200 - 2 0.001 0.002
+2025-08-03 01:47:35,958 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:35] "GET /web/webclient/translations/1754185655950 HTTP/1.1" 200 - 2 0.001 0.006
+2025-08-03 01:47:37,542 33 INFO prueba odoo.addons.base.models.res_users: Login successful for db:prueba login:admin from 172.20.0.1 
+2025-08-03 01:47:37,545 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:37] "POST /web/login HTTP/1.1" 303 - 28 0.008 0.304
+2025-08-03 01:47:37,550 33 INFO prueba odoo.addons.base.models.res_device: User 2 inserts device log (m2tgDHq18cQYgYuIhKwz-0mSkx5t-AzeiCS0idFOFo) 
+2025-08-03 01:47:37,618 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:37] "GET /odoo HTTP/1.1" 200 - 74 0.008 0.062
+2025-08-03 01:47:38,235 34 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/4b4350f/web.assets_web.min.js (id:197) 
+2025-08-03 01:47:38,245 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/assets/4b4350f/web.assets_web.min.js HTTP/1.1" 200 - 26 0.005 0.609
+2025-08-03 01:47:38,287 33 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/aaa8815/web.assets_web.min.css (id:198) 
+2025-08-03 01:47:38,297 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/assets/aaa8815/web.assets_web.min.css HTTP/1.1" 200 - 12 0.014 0.651
+2025-08-03 01:47:38,303 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/webclient/translations/d2c56b07ed5ced215bfc7ac9b473a7e7916c5840?lang=en_US HTTP/1.1" 200 - 1 0.000 0.001
+2025-08-03 01:47:38,313 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/webclient/load_menus/386c0517246da19c35ab26781dd057c1386a12fc91006a46d6ea145a8f2bd50f HTTP/1.1" 200 - 22 0.004 0.007
+2025-08-03 01:47:38,432 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.002
+2025-08-03 01:47:38,448 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /odoo/offline HTTP/1.1" 200 - 6 0.001 0.006
+2025-08-03 01:47:38,461 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 200 - 9 0.002 0.005
+2025-08-03 01:47:38,469 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/image/res.partner/3/avatar_128?unique=1754203654000 HTTP/1.1" 200 - 8 0.002 0.005
+2025-08-03 01:47:38,476 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "POST /web/action/load HTTP/1.1" 200 - 10 0.002 0.003
+2025-08-03 01:47:38,477 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/static/lib/odoo_ui_icons/fonts/odoo_ui_icons.woff2 HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,484 33 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/ba037c6/bus.websocket_worker_assets.min.js (id:199) 
+2025-08-03 01:47:38,486 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /bus/websocket_worker_bundle?v=18.0-5 HTTP/1.1" 200 - 8 0.001 0.006
+2025-08-03 01:47:38,492 33 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:47:38,494 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.000 0.003
+2025-08-03 01:47:38,559 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "POST /web/dataset/call_kw/ir.module.module/get_views HTTP/1.1" 200 - 57 0.008 0.017
+2025-08-03 01:47:38,580 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 52 0.005 0.007
+2025-08-03 01:47:38,583 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 1 0.000 0.001
+2025-08-03 01:47:38,594 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 3 0.001 0.009
+2025-08-03 01:47:38,596 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.001
+2025-08-03 01:47:38,697 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /web/static/img/odoo-icon-ios.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,704 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /sale_management/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,706 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /pos_restaurant/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,708 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /account/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,710 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /crm/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,712 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/mrp_workorder.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,714 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /website/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.000
+2025-08-03 01:47:38,716 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /stock/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,717 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/account_accountant.png HTTP/1.1" 200 - 0 0.000 0.000
+2025-08-03 01:47:38,718 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/knowledge.png HTTP/1.1" 200 - 0 0.000 0.000
+2025-08-03 01:47:38,719 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /website_sale/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.000
+2025-08-03 01:47:38,722 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/mrp_plm.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,748 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /purchase/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,750 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /point_of_sale/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,797 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /mrp/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,799 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /project/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,801 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/timesheet_grid.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,802 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /mass_mailing/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,837 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /hr_holidays/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,839 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/web_studio.png HTTP/1.1" 200 - 0 0.000 0.000
+2025-08-03 01:47:38,840 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /hr_expense/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,899 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/industry_fsm.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,900 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /hr_recruitment/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,903 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /maintenance/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,905 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /data_recycle/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,907 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /hr/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,910 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /marketing_card/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,937 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/sign.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,940 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/helpdesk.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,948 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/sale_subscription.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,973 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/quality_control.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,974 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /website_slides/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:38,997 34 INFO prueba odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/4881e53/web.assets_web_print.min.css (id:200) 
+2025-08-03 01:47:38,998 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:38] "GET /base/static/img/icons/planning.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,000 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /website_event/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,003 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /web/assets/4881e53/web.assets_web_print.min.css HTTP/1.1" 200 - 21 0.015 0.670
+2025-08-03 01:47:39,022 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /mail/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,024 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /contacts/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,048 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /calendar/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,052 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/social.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,062 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/hr_appraisal.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,085 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/marketing_automation.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,085 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /fleet/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,098 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /im_livechat/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,111 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/appointment.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,140 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /survey/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,140 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/web_mobile.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,164 33 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /hr_attendance/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,164 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /repair/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,177 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /mass_mailing_sms/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,187 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/stock_barcode.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,199 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /project_todo/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,211 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /hr_skills/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,226 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/voip.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,238 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /lunch/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.002
+2025-08-03 01:47:39,250 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /website_hr_recruitment/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,261 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /base/static/img/icons/sale_amazon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:39,274 34 INFO ? werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:39] "GET /hr_contract/static/description/icon.png HTTP/1.1" 200 - 0 0.000 0.001
+2025-08-03 01:47:40,796 33 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:47:40,798 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:40] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.004
+2025-08-03 01:47:42,929 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:47:42,934 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:42] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.002 0.012
+2025-08-03 01:47:48,496 33 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:47:48,500 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:48] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.010
+2025-08-03 01:47:54,818 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:47:54,820 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:47:54] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.000 0.004
+2025-08-03 01:48:05,960 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:48:05,964 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:48:05] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.009
+2025-08-03 01:48:13,505 37 INFO prueba odoo.modules.loading: loading 1 modules... 
+2025-08-03 01:48:13,511 37 INFO prueba odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2025-08-03 01:48:13,516 37 INFO prueba odoo.modules.loading: loading 12 modules... 
+2025-08-03 01:48:13,649 37 INFO prueba odoo.modules.loading: 12 modules loaded in 0.13s, 0 queries (+0 extra) 
+2025-08-03 01:48:13,669 37 INFO prueba odoo.modules.loading: Modules loaded. 
+2025-08-03 01:48:13,671 37 INFO prueba odoo.modules.registry: Registry loaded in 0.194s 
+2025-08-03 01:48:13,684 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2025-08-03 01:48:13,696 37 INFO prueba odoo.addons.base.models.ir_attachment: filestore gc 65 checked, 0 removed 
+2025-08-03 01:48:13,717 37 INFO prueba odoo.addons.base.models.res_users: GC'd 1 user log entries 
+2025-08-03 01:48:13,721 37 INFO prueba odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2025-08-03 01:48:13,723 37 INFO prueba odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-08-03 01:48:13,724 37 INFO prueba odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-08-03 01:48:13,728 37 INFO prueba odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2025-08-03 01:48:13,733 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) done in 0.048s 
+2025-08-03 01:48:13,735 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) processed 0 records, 0 records remaining 
+2025-08-03 01:48:13,740 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) completed 
+2025-08-03 01:48:13,744 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) starting 
+2025-08-03 01:48:13,746 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) done in 0.002s 
+2025-08-03 01:48:13,748 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) processed 0 records, 0 records remaining 
+2025-08-03 01:48:13,749 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) completed 
+2025-08-03 01:48:21,177 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:48:21,181 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:48:21] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.011
+2025-08-03 01:48:46,237 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:48:46,239 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:48:46] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.007
+2025-08-03 01:49:20,968 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2025-08-03 01:49:20,991 37 INFO prueba odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2025-08-03 01:49:21,008 37 INFO prueba odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2025-08-03 01:49:21,010 37 INFO prueba odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2025-08-03 01:49:21,012 37 INFO prueba odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-08-03 01:49:21,013 37 INFO prueba odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-08-03 01:49:21,017 37 INFO prueba odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2025-08-03 01:49:21,021 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) done in 0.052s 
+2025-08-03 01:49:21,023 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) processed 0 records, 0 records remaining 
+2025-08-03 01:49:21,024 37 INFO prueba odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) completed 
+2025-08-03 01:49:22,408 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:49:22,413 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:49:22] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.002 0.012
+2025-08-03 01:49:47,481 33 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:49:47,485 33 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:49:47] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.001 0.014
+2025-08-03 01:50:23,539 34 ERROR prueba odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 914, in open_connection
+    socket = request.httprequest._HTTPRequest__environ['socket']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'socket'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2533, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2060, in _serve_db
+    return self._transactioning(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2123, in _transactioning
+    return service_model.retrying(func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 156, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2090, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2251, in dispatch
+    return self.request.registry['ir.http']._dispatch(endpoint)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 333, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 754, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/controllers/websocket.py", line 20, in websocket
+    return WebsocketConnectionHandler.open_connection(request, version)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/bus/websocket.py", line 927, in open_connection
+    raise RuntimeError(
+RuntimeError: Couldn't bind the websocket. Is the connection opened on the evented port (8072)?
+2025-08-03 01:50:23,543 34 INFO prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:50:23] "GET /websocket?version=18.0-5 HTTP/1.1" 500 - 1 0.002 0.009
+2025-08-03 01:50:47,739 34 ERROR prueba werkzeug: 172.20.0.1 - - [03/Aug/2025 01:50:47] Request timed out: TimeoutError('timed out') - - -
+2025-08-03 01:53:45,957 1 INFO ? odoo.service.server: Stopping gracefully 
+2025-08-03 01:53:45,960 34 INFO ? odoo.service.server: Worker (34) exiting. request_count: 36, registry count: 1. 
+2025-08-03 01:53:45,960 33 INFO ? odoo.service.server: Worker (33) exiting. request_count: 87, registry count: 1. 
+2025-08-03 01:53:46,031 37 INFO ? odoo.service.server: Worker (37) exiting. request_count: 5, registry count: 1. 
+2025-08-03 01:53:46,041 38 INFO ? odoo.service.server: Worker (38) exiting. request_count: 5, registry count: 0. 
+2025-08-03 01:54:03,759 1 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:54:03,759 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:54:03,760 1 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:54:03,760 1 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:54:03,855 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:54:03,859 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:54:03,958 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on 0.0.0.0:8069 
+2025-08-03 01:54:03,961 33 INFO ? odoo.service.server: Worker WorkerHTTP (33) alive 
+2025-08-03 01:54:03,962 34 INFO ? odoo.service.server: Worker WorkerHTTP (34) alive 
+2025-08-03 01:54:03,963 36 INFO ? odoo.service.server: Worker WorkerCron (36) alive 
+2025-08-03 01:54:03,964 37 INFO ? odoo.service.server: Worker WorkerCron (37) alive 
+2025-08-03 01:54:04,337 35 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:54:04,338 35 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:54:04,338 35 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:54:04,338 35 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:54:04,442 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:54:04,449 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:54:04,544 35 INFO ? odoo.service.server: Evented Service (longpolling) running on 0.0.0.0:8072 
+2025-08-03 01:55:34,718 1 INFO ? odoo.service.server: Stopping gracefully 
+2025-08-03 01:55:34,722 34 INFO ? odoo.service.server: Worker (34) exiting. request_count: 0, registry count: 0. 
+2025-08-03 01:55:34,722 33 INFO ? odoo.service.server: Worker (33) exiting. request_count: 0, registry count: 0. 
+2025-08-03 01:55:34,783 36 INFO ? odoo.service.server: Worker (36) exiting. request_count: 1, registry count: 0. 
+2025-08-03 01:55:34,793 37 INFO ? odoo.service.server: Worker (37) exiting. request_count: 1, registry count: 0. 
+2025-08-03 01:55:39,724 1 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:55:39,725 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:55:39,725 1 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:55:39,725 1 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:55:39,822 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:55:39,827 1 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:55:39,922 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on 0.0.0.0:8069 
+2025-08-03 01:55:39,924 33 INFO ? odoo.service.server: Worker WorkerHTTP (33) alive 
+2025-08-03 01:55:39,926 34 INFO ? odoo.service.server: Worker WorkerHTTP (34) alive 
+2025-08-03 01:55:39,927 36 INFO ? odoo.service.server: Worker WorkerCron (36) alive 
+2025-08-03 01:55:39,928 38 INFO ? odoo.service.server: Worker WorkerCron (38) alive 
+2025-08-03 01:55:40,306 35 INFO ? odoo: Odoo version 18.0-20250725 
+2025-08-03 01:55:40,306 35 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-08-03 01:55:40,306 35 INFO ? odoo: addons paths: ['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/18.0', '/mnt/extra-addons'] 
+2025-08-03 01:55:40,307 35 INFO ? odoo: database: odoo@db:5432 
+2025-08-03 01:55:40,407 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2025-08-03 01:55:40,413 35 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltoimage binary at /usr/local/bin/wkhtmltoimage 
+2025-08-03 01:55:40,510 35 INFO ? odoo.service.server: Evented Service (longpolling) running on 0.0.0.0:8072 
