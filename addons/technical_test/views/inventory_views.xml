@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_inventory_list" model="ir.ui.view">
+        <field name="name">technical.test.inventory.list</field>
+        <field name="model">technical.test.inventory</field>
+        <field name="arch" type="xml">
+            <list string="Inventory">
+                <field name="product_id"/>
+                <field name="quantity"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_inventory_form" model="ir.ui.view">
+        <field name="name">technical.test.inventory.form</field>
+        <field name="model">technical.test.inventory</field>
+        <field name="arch" type="xml">
+            <form string="Inventory">
+                <sheet>
+                    <group>
+                        <field name="product_id" required="1"/>
+                        <field name="quantity"/>
+                    </group>
+                    
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_inventory" model="ir.actions.act_window">
+        <field name="name">Inventory</field>
+        <field name="res_model">technical.test.inventory</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

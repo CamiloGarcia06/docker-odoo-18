@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Root app menu with icon -->
+    <menuitem id="menu_technical_test_root" name="Technical Test" sequence="10" web_icon="technical_test,static/description/icon.png" action="action_products"/>
+
+    <!-- Products menu uses the default action to open list view -->
+    <menuitem id="menu_products" name="Products" parent="menu_technical_test_root" action="action_products"/>
+
+    <!-- Inventory menu linked to its action -->
+    <menuitem id="menu_inventory" name="Inventory" parent="menu_technical_test_root" action="action_inventory"/>
+
+    <!-- Purchases menu linked to its action -->
+    <menuitem id="menu_purchases" name="Purchases" parent="menu_technical_test_root" action="action_purchases"/>
+</odoo>
