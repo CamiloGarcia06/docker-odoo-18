@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_purchase_history_list" model="ir.ui.view">
+        <field name="name">technical.test.purchase.history.list</field>
+        <field name="model">technical.test.purchase.history</field>
+        <field name="arch" type="xml">
+            <list string="Purchases">
+                <field name="product_id"/>
+                <field name="quantity"/>
+                <field name="note"/>
+                <field name="timestamp"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_purchase_history_form" model="ir.ui.view">
+        <field name="name">technical.test.purchase.history.form</field>
+        <field name="model">technical.test.purchase.history</field>
+        <field name="arch" type="xml">
+            <form string="Purchase">
+                <sheet>
+                    <group>
+                        <field name="product_id" required="1"/>
+                        <field name="quantity" required="1"/>
+                        <field name="note"/>
+                        <field name="timestamp"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_purchases" model="ir.actions.act_window">
+        <field name="name">Purchases</field>
+        <field name="res_model">technical.test.purchase.history</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

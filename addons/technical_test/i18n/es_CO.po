@@ -1,0 +1,94 @@
+# Translation of Odoo Module Technical Test to Spanish (Colombia)
+msgid ""
+msgstr ""
+"Project-Id-Version: technical_test\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-14 00:00+0000\n"
+"PO-Revision-Date: 2025-08-14 00:00+0000\n"
+"Last-Translator: Your Name <you@example.com>\n"
+"Language-Team: es_CO <LL@li.org>\n"
+"Language: es_CO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. python
+#: models/inventory.py:20
+msgid "Quantity cannot be negative"
+msgstr "La cantidad no puede ser negativa"
+
+#. python
+#: models/inventory.py:50 models/inventory.py:64 models/purchase_wizard.py:16
+msgid "Purchase quantity must be positive."
+msgstr "La cantidad de compra debe ser positiva."
+
+#. python
+#: models/inventory.py:62
+msgid "Product is required for a purchase."
+msgstr "El producto es obligatorio para una compra."
+
+#. python
+#: models/inventory.py:69
+msgid "Insufficient stock. Available: %s, Requested: %s"
+msgstr "Stock insuficiente. Disponible: %s, Solicitado: %s"
+
+#. python
+#: models/purchase_wizard.py:26
+msgid "Insufficient stock for product %s. Available: %s, Requested: %s"
+msgstr "Stock insuficiente para el producto %s. Disponible: %s, Solicitado: %s"
+
+#. python
+#: models/purchase_wizard.py:44
+msgid "Purchase of %s x %s confirmed."
+msgstr "Compra confirmada de %s x %s."
+
+#. xml
+#: views/product_views.xml:6
+msgid "Products"
+msgstr "Productos"
+
+#. xml
+#: views/product_views.xml:18
+msgid "Product"
+msgstr "Producto"
+
+#. xml
+#: views/product_views.xml:26 views/inventory_views.xml:24 views/purchase_wizard_views.xml:14
+msgid "New Purchase"
+msgstr "Nueva compra"
+
+#. xml
+#: views/product_views.xml:38
+msgid "Create your first product"
+msgstr "Crea tu primer producto"
+
+#. xml
+#: views/inventory_views.xml:6
+msgid "Inventory"
+msgstr "Inventario"
+
+#. xml
+#: views/inventory_views.xml:17
+msgid "Inventory"
+msgstr "Inventario"
+
+#. xml
+#: views/purchase_views.xml:6
+msgid "Purchases"
+msgstr "Compras"
+
+#. xml
+#: views/purchase_views.xml:19
+msgid "Purchase"
+msgstr "Compra"
+
+#. xml
+#: views/purchase_wizard_views.xml:14
+msgid "Confirm Purchase"
+msgstr "Confirmar compra"
+
+#. xml
+#: views/purchase_wizard_views.xml:15
+msgid "Cancel"
+msgstr "Cancelar"

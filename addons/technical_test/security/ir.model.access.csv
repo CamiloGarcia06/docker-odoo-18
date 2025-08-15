@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_product_user,access_product_user,model_technical_test_product,base.group_user,1,1,1,1
+access_inventory_user,access_inventory_user,model_technical_test_inventory,base.group_user,1,1,1,1
+access_purchase_history_user,access_purchase_history_user,model_technical_test_purchase_history,base.group_user,1,0,1,0
